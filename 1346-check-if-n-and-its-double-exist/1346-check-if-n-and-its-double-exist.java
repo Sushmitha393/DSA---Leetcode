@@ -1,13 +1,17 @@
 class Solution {
     public boolean checkIfExist(int[] arr) {
+        HashSet<Integer> set= new HashSet<>();
         boolean istrue=false;
         for(int i=0;i<arr.length;i++){
-            for(int j=0;j<arr.length;j++){
-                if(i!=j && arr[j]*2==arr[i]){
-                    istrue=true;
-                    
-                }
+            int req=2*arr[i];
+            if(set.contains(req) || (set.contains(arr[i]/2)) && (arr[i]%2==0)){
+                istrue=true;
             }
+            else{
+                set.add(arr[i]);
+            }
+            
+
         }
         return istrue;
         
