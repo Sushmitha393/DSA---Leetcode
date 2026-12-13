@@ -1,22 +1,23 @@
 class Solution {
-    public String rev(String s){
-        String res="";
-        for(int i=0;i<s.length();i++){
-            res=s.charAt(i)+res;
+    public Boolean pallin(String s){
+       int left=0;
+       int right=s.length()-1;
+       while(left<right){
+        if(s.charAt(left)!=s.charAt(right)){
+            return false;
         }
-        return res;
+        left++;
+        right--;
+       }
+       return true;
     }
     public String firstPalindrome(String[] words) {
-        String res="";
-        for(int i=0;i<words.length;i++){
-            String  rev=rev(words[i]);
-            if(rev.equals(words[i])){
-                res=words[i];
-                break;
-
-            }
+       for(int i=0;i<words.length;i++){
+        if(pallin(words[i])){
+            return words[i];
         }
-        return res;
+       }
+       return "";
         
     }
 }
