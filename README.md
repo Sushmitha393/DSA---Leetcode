@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2562-find-the-array-concatenation-value) |
 ## Two Pointers
@@ -41,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
+## Math
+|  |
+| ------- |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 <!---LeetCode Topics End-->
