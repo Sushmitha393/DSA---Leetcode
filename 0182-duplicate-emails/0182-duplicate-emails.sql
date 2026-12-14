@@ -2,4 +2,4 @@
 SELECT email
 FROM Person
 GROUP BY email
-HAVIN
+HAVING COUNT(*) > 1;
