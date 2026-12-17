@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1189-maximum-number-of-balloons](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Search
 |  |
@@ -41,9 +42,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1189-maximum-number-of-balloons](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Math
 |  |
 | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+## Counting
+|  |
+| ------- |
+| [1189-maximum-number-of-balloons](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1189-maximum-number-of-balloons) |
 <!---LeetCode Topics End-->
