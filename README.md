@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## String
 |  |
@@ -53,4 +55,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1189-maximum-number-of-balloons) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
