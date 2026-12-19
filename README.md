@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0020-valid-parentheses) |
 | [1189-maximum-number-of-balloons](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -63,4 +64,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
