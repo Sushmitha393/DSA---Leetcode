@@ -57,4 +57,16 @@ For each problem, I aim to understand:
 |  |
 | ------- |
 | [3340-check-balanced-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3340-check-balanced-string) |
+## Array
+|  |
+| ------- |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
+## Hash Table
+|  |
+| ------- |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
+## Counting
+|  |
+| ------- |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 <!---LeetCode Topics End-->
