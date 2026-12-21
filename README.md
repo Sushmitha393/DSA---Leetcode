@@ -1,55 +1,52 @@
-# 💻 DSA & LeetCode – Daily Coding Practice
+# LeetCode DSA Daily Practice 💻
 
-## 📌 About
-Welcome to my Data Structures and Algorithms (DSA) practice repository!
+This repository documents my journey of practising Data Structures and Algorithms using Java.
 
-This repository contains my solutions to LeetCode problems, written primarily in Java. I use this repository to practice coding regularly, strengthen problem-solving skills, and prepare for technical interviews.
+I solve LeetCode problems regularly to strengthen my problem-solving skills, improve logical thinking and prepare for technical interviews.
 
-My goal is to improve consistency, understand different approaches, and develop efficient solutions.
+## 🛠️ Language & Platform
 
-## 🎯 Objectives
-- Practice DSA problems regularly.
-- Strengthen problem-solving and logical thinking.
-- Understand time and space complexity.
-- Learn multiple approaches to solving problems.
-- Improve coding efficiency.
-- Prepare for technical interviews and coding assessments.
+- **Language:** Java
+- **Platform:** LeetCode
+- **IDE:** Eclipse
 
-## 📚 Topics Covered
+## 📚 Topics Practising
+
 - Arrays
 - Strings
-- Searching and Sorting
-- Linked Lists
-- Stack and Queue
-- Hashing
-- Trees and Binary Trees
-- Graphs
+- HashMap & HashSet
 - Two Pointers
-- Sliding Window
+- Sliding window
+- Stack
+- Queue
+- LinkedList
+- Trees
+- Graphs
 
-## 🛠️ Technologies & Platforms
-- **Language:** Java
-- **Practice Platform:** LeetCode
-- **Version Control:** Git & GitHub
-- **IDE:** Eclipse / Spring Tool Suite
+## 🎯 Goals
 
-## 📂 Repository Structure
+- Maintain consistency in problem-solving.
+- Understand different approaches to coding problems.
+- Improve logical thinking and coding efficiency.
+- Practise writing optimized Java solutions.
+- Strengthen technical interview preparation.
 
-Solutions are organized as Java programs based on the problems practiced.
+## 📈 Practice Approach
 
-Each solution focuses on implementing the problem requirements and improving algorithmic thinking.
+For each problem, I aim to understand:
 
-## 📈 My Coding Journey
-- Consistent LeetCode practice.
-- Solving problems across different difficulty levels.
-- Learning new DSA concepts.
-- Improving solution efficiency.
-- Tracking progress through GitHub commits.
+- Problem statement
+- Approach and logic
+- Java implementation
+- Time complexity
+- Space complexity
 
-## 🤝 Connect With Me
-- **GitHub:** [Sushmitha393](https://github.com/Sushmitha393)
-- **LinkedIn:** [Sushmitha A](https://www.linkedin.com/in/sushmitha-aml)
-- **LeetCode:** [My LeetCode Profile](https://leetcode.com/)
+## 🔗 Coding Profiles
+
+- **LeetCode:** https://leetcode.com/u/sushmitha-a/
+- **GitHub:** https://github.com/Sushmitha393
+- **LinkedIn:** https://www.linkedin.com/in/sushmitha-aml/
 
 ---
-⭐ Consistency is the key to mastering DSA. This repository reflects my continuous learning and problem-solving journey.
+
+⭐ Consistency is the key to improvement. One problem at a time!
