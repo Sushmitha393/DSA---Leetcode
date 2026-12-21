@@ -69,4 +69,8 @@ For each problem, I aim to understand:
 |  |
 | ------- |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
