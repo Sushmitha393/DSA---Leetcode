@@ -50,3 +50,11 @@ For each problem, I aim to understand:
 ---
 
 ⭐ Consistency is the key to improvement. One problem at a time!
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [3340-check-balanced-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3340-check-balanced-string) |
+<!---LeetCode Topics End-->
