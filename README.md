@@ -61,6 +61,7 @@ For each problem, I aim to understand:
 ## Array
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Hash Table
@@ -92,4 +93,16 @@ For each problem, I aim to understand:
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
+## Sorting
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
