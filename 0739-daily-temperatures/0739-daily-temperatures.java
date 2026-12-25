@@ -7,11 +7,11 @@ class Solution {
             while(!st.isEmpty() && temp[i]>=temp[st.peek()]){
                 st.pop();
             }
-            if(!st.isEmpty()   && temp[i]<temp[st.peek()]){
-                 res[i]=st.peek()-i;
+            if(st.isEmpty()){
+                 res[i]=0;
             }
             else{
-                res[i]=0;
+                res[i]=st.peek()-i;
             }
             st.push(i);
         }
