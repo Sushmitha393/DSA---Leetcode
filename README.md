@@ -56,6 +56,7 @@ For each problem, I aim to understand:
 ## String
 |  |
 | ------- |
+| [1544-make-the-string-great](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1544-make-the-string-great) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3340-check-balanced-string) |
 ## Array
@@ -82,6 +83,7 @@ For each problem, I aim to understand:
 | [0155-min-stack](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [1544-make-the-string-great](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1544-make-the-string-great) |
 ## Design
 |  |
 | ------- |
