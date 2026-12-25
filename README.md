@@ -62,6 +62,7 @@ For each problem, I aim to understand:
 ## Array
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 | [0739-daily-temperatures](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0739-daily-temperatures) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -69,6 +70,7 @@ For each problem, I aim to understand:
 ## Hash Table
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0496-next-greater-element-i) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Counting
 |  |
@@ -84,6 +86,7 @@ For each problem, I aim to understand:
 | [0155-min-stack](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0739-daily-temperatures) |
 | [1544-make-the-string-great](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1544-make-the-string-great) |
 ## Design
@@ -112,5 +115,6 @@ For each problem, I aim to understand:
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
