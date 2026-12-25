@@ -1,20 +1,16 @@
 class Solution {
     public String makeGood(String s) {
-        Stack<Character> st= new Stack<>();
+        StringBuilder sb= new StringBuilder();
         for(int i=0;i<s.length();i++){
-            char ch= s.charAt(i);
-            if(!st.isEmpty() && Math.abs(st.peek()-ch)==32){
-                st.pop();
+            char ch =s.charAt(i);
+            if(sb.length()>0 && Math.abs(sb.charAt(sb.length()-1)-ch)==32){
+                sb.deleteCharAt(sb.length()-1);
             }
             else{
-                st.push(ch);
+                sb.append(ch);
             }
         }
-        String res="";
-        while(!st.isEmpty()){
-            res=st.pop()+res;
-        }
-        return res;
+        return sb.toString();
         
     }
 }
