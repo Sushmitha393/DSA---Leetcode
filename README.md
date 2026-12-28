@@ -56,6 +56,7 @@ For each problem, I aim to understand:
 ## String
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1544-make-the-string-great](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1544-make-the-string-great) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3340-check-balanced-string) |
@@ -126,4 +127,8 @@ For each problem, I aim to understand:
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+## Two Pointers
+|  |
+| ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 <!---LeetCode Topics End-->
