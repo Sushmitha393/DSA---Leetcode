@@ -1,4 +1,8 @@
 class Solution {
+
+    public boolean isvowel(char ch){
+        return "aeiouAEIOU".indexOf(ch)!=-1;
+    }
     public String reverseVowels(String s) {
         int left = 0;
         int right = s.length() - 1;
@@ -7,12 +11,10 @@ class Solution {
             char ch1 = arr[left];
             char ch2 = arr[right];
 
-            if (!(ch1 == 'a' || ch1 == 'e' || ch1 == 'i' || ch1 == 'o' || ch1 == 'u' ||
-                    ch1 == 'A' || ch1 == 'E' || ch1 == 'I' || ch1 == 'O' || ch1 == 'U')) {
+            if (!isvowel(ch1)) {
                 left++;
             } 
-            else if (!(ch2 == 'a' || ch2 == 'e' || ch2 == 'i' || ch2 == 'o' || ch2 == 'u' ||
-                    ch2 == 'A' || ch2 == 'E' || ch2 == 'I' || ch2 == 'O' || ch2 == 'U')) {
+            else if (!isvowel(ch2)) {
                 right--;
             }
              else {
