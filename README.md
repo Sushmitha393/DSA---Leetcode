@@ -59,6 +59,7 @@ For each problem, I aim to understand:
 | [0345-reverse-vowels-of-a-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1544-make-the-string-great](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/1544-make-the-string-great) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3340-check-balanced-string) |
 ## Array
@@ -70,6 +71,7 @@ For each problem, I aim to understand:
 | [0561-array-partition](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0561-array-partition) |
 | [0739-daily-temperatures](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0739-daily-temperatures) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Hash Table
@@ -77,11 +79,13 @@ For each problem, I aim to understand:
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0496-next-greater-element-i) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Counting
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Database
 |  |
