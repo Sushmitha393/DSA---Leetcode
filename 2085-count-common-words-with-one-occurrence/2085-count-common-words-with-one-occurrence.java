@@ -1,20 +1,21 @@
 class Solution {
-    public int countWords(String[] words1, String[] words2) {
-        HashMap<String,Integer> map1= new HashMap<>();
-        HashMap<String,Integer> map2= new HashMap<>();
-        for(String s:words1){
-            map1.put(s,map1.getOrDefault(s,0)+1);
+    public int countWords(String[] w1, String[] w2) {
+        Map<String, Integer> m1 = new HashMap<>();
+        for (String s1 : w1) {
+            m1.put(s1, m1.getOrDefault(s1, 0) + 1);
+        }
 
+        Map<String, Integer> m2 = new HashMap<>();
+        for (String s2 : w2) {
+            m2.put(s2, m2.getOrDefault(s2, 0) + 1);
         }
-        for(String s:words2){
-            map2.put(s,map2.getOrDefault(s,0)+1);
-        }
-        int count=0;
-        for(String res:words1){
-            if(map2.containsKey(res) && map1.get(res)==1  && map2.get(res)==1){
+
+        int count = 0;
+        for (String k1 : m1.keySet()) {
+            if (m2.getOrDefault(k1, 0) == 1 && m1.get(k1) == 1  ) {
                 count++;
             }
-        }  
-        return count;   
+        }
+        return count;
     }
 }
