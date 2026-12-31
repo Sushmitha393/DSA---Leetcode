@@ -62,6 +62,7 @@ For each problem, I aim to understand:
 | [2085-count-common-words-with-one-occurrence](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3340-check-balanced-string) |
+| [3894-traffic-signal-color](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -135,8 +136,13 @@ For each problem, I aim to understand:
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [3894-traffic-signal-color](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Sushmitha393/DSA---Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
